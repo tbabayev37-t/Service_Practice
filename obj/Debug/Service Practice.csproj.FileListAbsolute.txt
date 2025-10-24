@@ -1,0 +1,7 @@
+C:\Users\Lenovo\source\repos\Service Practice\bin\Debug\Service Practice.exe.config
+C:\Users\Lenovo\source\repos\Service Practice\bin\Debug\Service Practice.exe
+C:\Users\Lenovo\source\repos\Service Practice\bin\Debug\Service Practice.pdb
+C:\Users\Lenovo\source\repos\Service Practice\obj\Debug\Service Practice.csproj.AssemblyReference.cache
+C:\Users\Lenovo\source\repos\Service Practice\obj\Debug\Service Practice.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\source\repos\Service Practice\obj\Debug\Service Practice.exe
+C:\Users\Lenovo\source\repos\Service Practice\obj\Debug\Service Practice.pdb
